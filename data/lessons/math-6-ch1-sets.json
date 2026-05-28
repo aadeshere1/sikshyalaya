@@ -1,0 +1,1578 @@
+{
+  "lessonId": "math-6-ch1-sets",
+  "title": "Sets",
+  "subtitle": "Chapter 1 – Introduction to Sets",
+  "subject": "mathematics",
+  "class": 6,
+  "icon": "🔢",
+  "color": "#7C3AED",
+  "gradient": "from-violet-600 to-purple-500",
+  "sections": [
+    {
+      "sectionId": "pre-exercise",
+      "title": "Let's Think About It",
+      "questions": [
+        {
+          "id": "pre-q1",
+          "number": "1",
+          "type": "multiple-select",
+          "section": "pre-exercise",
+          "question": "In which of the following collections you can list the members? Let's tick the collections.",
+          "options": [
+            { "id": "a", "text": "A collection of delicious fruits. (A fruit may be delicious to you, may not be delicious to other.)" },
+            { "id": "b", "text": "A collection of fruits." },
+            { "id": "c", "text": "A collection of high mountains which are more than 7,000 m." },
+            { "id": "d", "text": "A collection of high mountains. (A mountain higher than another mountain may have less height than other mountains)" }
+          ],
+          "correctAnswer": ["b", "c"],
+          "answerMode": "set",
+          "hint": "Think about whether every person would agree on the same members. If different people might include different items, the collection is NOT well-defined!",
+          "hintSteps": [
+            { "text": "Ask yourself: Can two people disagree about what belongs here?" },
+            { "text": "Option (a): 'delicious' means different things to different people → NOT well-defined." },
+            { "text": "Option (b): 'fruits' is clear — everyone agrees what a fruit is → well-defined ✓" },
+            { "text": "Option (c): 'more than 7,000 m' is a fixed rule — no disagreement → well-defined ✓" },
+            { "text": "Option (d): 'high mountain' — how high is 'high'? Different people disagree → NOT well-defined." }
+          ],
+          "solution": "The well-defined collections are (b) and (c). A collection is 'well-defined' when there is no doubt about whether an object belongs to it. 'Fruits' has a clear definition, and 'mountains more than 7,000 m' has a fixed measurable rule. 'Delicious fruits' and 'high mountains' depend on personal opinion, so they are NOT well-defined.",
+          "solutionSteps": [
+            { "step": 1, "text": "(a) Delicious fruits — NOT well-defined. 'Delicious' is subjective; what is delicious to you may not be to someone else." },
+            { "step": 2, "text": "(b) A collection of fruits — WELL-DEFINED ✓. Everyone agrees on what a fruit is (a plant product with seeds, etc.)." },
+            { "step": 3, "text": "(c) Mountains more than 7,000 m — WELL-DEFINED ✓. We can measure height exactly and decide if a mountain qualifies." },
+            { "step": 4, "text": "(d) High mountains — NOT well-defined. 'High' is relative — there is no fixed rule for what counts as 'high'." }
+          ],
+          "points": 20,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q2a",
+          "groupId": "pre-q2",
+          "number": "2a",
+          "type": "text-input",
+          "section": "pre-exercise",
+          "question": "Write the members of this collection inside curly $\\{\\}$ brackets and name the collection using a capital letter.\n\nThe collection of the first five letters of 'Nepali Barnamala'.\n\n$A = \\{$ ……… $\\}$",
+          "correctAnswer": "क, ख, ग, घ, ङ",
+          "answerMode": "set",
+          "expectedElements": ["क", "ख", "ग", "घ", "ङ"],
+          "hint": "The Nepali Barnamala (alphabet) starts with: क, ख, ग, घ, ङ ...",
+          "hintSteps": [
+            { "text": "Barnamala = Nepali alphabet arranged in a fixed order." },
+            { "text": "The first five letters are: क, ख, ग, घ, ङ" },
+            { "text": "Write them inside { } separated by commas." }
+          ],
+          "solution": "$A = \\{$क, ख, ग, घ, ङ$\\}$\n\nThese are the first five consonants (व्यञ्जन) of the Nepali Barnamala, written in order.",
+          "solutionSteps": [
+            { "step": 1, "text": "The Nepali Barnamala starts with: क, ख, ग, घ, ङ, च, छ, ज, झ, ञ, ट, ठ, ड, ढ, ण, त, थ, द, ध, न, प, फ, ब, भ, म, य, र, ल, व, श, ष, स, ह..." },
+            { "step": 2, "text": "First five letters: क (1st), ख (2nd), ग (3rd), घ (4th), ङ (5th)." },
+            { "step": 3, "text": "So A = {क, ख, ग, घ, ङ}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q2b",
+          "groupId": "pre-q2",
+          "number": "2b",
+          "type": "text-input",
+          "section": "pre-exercise",
+          "question": "Write the members of this collection inside curly $\\{\\}$ brackets and name the collection using a capital letter.\n\nThe collection of four planets closer to the Sun in the solar system.",
+          "correctAnswer": "Mercury, Venus, Earth, Mars",
+          "answerMode": "set",
+          "expectedElements": ["mercury", "venus", "earth", "mars"],
+          "hint": "The solar system has 8 planets. List them from closest to the Sun outward. The first four are the inner planets.",
+          "hintSteps": [
+            { "text": "Order of planets from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune." },
+            { "text": "The four CLOSEST (inner) planets are the first four on this list." },
+            { "text": "Write them inside { } separated by commas." }
+          ],
+          "solution": "$B = \\{$Mercury, Venus, Earth, Mars$\\}$\n\nThese are the four inner (terrestrial) planets closest to the Sun.",
+          "solutionSteps": [
+            { "step": 1, "text": "List planets from closest to farthest from Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune." },
+            { "step": 2, "text": "First four = closest to Sun: Mercury, Venus, Earth, Mars." },
+            { "step": 3, "text": "B = {Mercury, Venus, Earth, Mars}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q2c",
+          "groupId": "pre-q2",
+          "number": "2c",
+          "type": "text-input",
+          "section": "pre-exercise",
+          "question": "Write the members of this collection inside curly $\\{\\}$ brackets and name the collection using a capital letter.\n\nThe collection of prime numbers less than 10.",
+          "correctAnswer": "2, 3, 5, 7",
+          "answerMode": "set",
+          "expectedElements": ["2", "3", "5", "7"],
+          "hint": "A prime number has exactly 2 factors: 1 and itself. Check each number from 2 to 9.",
+          "hintSteps": [
+            { "text": "Prime numbers are divisible only by 1 and themselves." },
+            { "text": "Check: 2 (prime ✓), 3 (prime ✓), 4 = 2×2 (not prime), 5 (prime ✓), 6 = 2×3 (not prime), 7 (prime ✓), 8 = 2×4 (not prime), 9 = 3×3 (not prime)" },
+            { "text": "Note: 1 is NOT a prime number." }
+          ],
+          "solution": "$C = \\{2, 3, 5, 7\\}$\n\nPrime numbers less than 10 are: 2, 3, 5, and 7. Note that 1 is not prime, and 4, 6, 8, 9 are composite numbers.",
+          "solutionSteps": [
+            { "step": 1, "text": "Check each number from 1 to 9:" },
+            { "step": 2, "text": "1 → NOT prime (only 1 factor). 2 → prime ✓. 3 → prime ✓. 4 = 2×2 → NOT prime." },
+            { "step": 3, "text": "5 → prime ✓. 6 = 2×3 → NOT prime. 7 → prime ✓. 8 = 2×4 → NOT prime. 9 = 3×3 → NOT prime." },
+            { "step": 4, "text": "C = {2, 3, 5, 7}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q2d",
+          "groupId": "pre-q2",
+          "number": "2d",
+          "type": "text-input",
+          "section": "pre-exercise",
+          "question": "Write the members of this collection inside curly $\\{\\}$ brackets and name the collection using a capital letter.\n\nThe collection of even numbers between 5 and 15.",
+          "correctAnswer": "6, 8, 10, 12, 14",
+          "answerMode": "set",
+          "expectedElements": ["6", "8", "10", "12", "14"],
+          "hint": "Even numbers are divisible by 2. 'Between 5 and 15' means strictly between (not including 5 or 15).",
+          "hintSteps": [
+            { "text": "'Between 5 and 15' means: 6, 7, 8, 9, 10, 11, 12, 13, 14 (5 and 15 are excluded)." },
+            { "text": "From these, pick the even ones (divisible by 2)." },
+            { "text": "Even numbers: 6, 8, 10, 12, 14." }
+          ],
+          "solution": "$D = \\{6, 8, 10, 12, 14\\}$\n\nEven numbers between 5 and 15 (exclusive) are 6, 8, 10, 12, and 14.",
+          "solutionSteps": [
+            { "step": 1, "text": "Numbers between 5 and 15 (not including 5 and 15): 6, 7, 8, 9, 10, 11, 12, 13, 14." },
+            { "step": 2, "text": "Select only even numbers: 6, 8, 10, 12, 14." },
+            { "step": 3, "text": "D = {6, 8, 10, 12, 14}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q3a",
+          "groupId": "pre-q3",
+          "number": "3a",
+          "type": "descriptive",
+          "section": "pre-exercise",
+          "question": "Let's write any five members of the following collection.\n\nThe collection of students of your class whose roll numbers are odd numbers.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Odd numbers are 1, 3, 5, 7, 9, 11, 13... Pick any five students from your class who have odd roll numbers.",
+          "hintSteps": [
+            { "text": "Odd numbers: 1, 3, 5, 7, 9, 11, 13, 15..." },
+            { "text": "Look at your class roll numbers and pick those that are odd." },
+            { "text": "Write any 5 of them as the members of this set." }
+          ],
+          "solution": "This is an open-ended question — the answer depends on your class roll numbers.\n\nExample: If your class has students with roll numbers 1 to 30, then the set of students with ODD roll numbers would include: Roll No. 1, 3, 5, 7, 9, ... (and so on up to 29).\n\nYou could write any 5, for example: {Roll 1, Roll 3, Roll 5, Roll 7, Roll 9}",
+          "solutionSteps": [
+            { "step": 1, "text": "Identify which roll numbers in your class are odd: 1, 3, 5, 7, 9, 11, ..." },
+            { "step": 2, "text": "Pick any 5 of those roll numbers (or the student names with those roll numbers)." },
+            { "step": 3, "text": "Write them inside curly brackets: {Student1, Student3, Student5, Student7, Student9}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "pre-q3b",
+          "groupId": "pre-q3",
+          "number": "3b",
+          "type": "descriptive",
+          "section": "pre-exercise",
+          "question": "Let's write any five members of the following collection.\n\nThe collection of students of your class whose roll numbers are composite numbers less than 12.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Composite numbers are numbers with MORE than 2 factors (not prime, not 1). Find composite numbers less than 12 first.",
+          "hintSteps": [
+            { "text": "Composite numbers less than 12: 4, 6, 8, 9, 10." },
+            { "text": "Why? 4=2×2, 6=2×3, 8=2×4, 9=3×3, 10=2×5 — all have more than 2 factors." },
+            { "text": "Note: 1 is neither prime nor composite. 2,3,5,7,11 are prime (not composite)." }
+          ],
+          "solution": "Composite numbers less than 12 are: 4, 6, 8, 9, 10.\n\nSo you need to find students in your class whose roll numbers are 4, 6, 8, 9, or 10 (if those roll numbers exist in your class).\n\nThis gives at most 5 members: {Student with Roll 4, Roll 6, Roll 8, Roll 9, Roll 10}",
+          "solutionSteps": [
+            { "step": 1, "text": "Find composite numbers less than 12:" },
+            { "step": 2, "text": "4 (= 2×2 ✓), 6 (= 2×3 ✓), 8 (= 2×4 ✓), 9 (= 3×3 ✓), 10 (= 2×5 ✓)." },
+            { "step": 3, "text": "1 is neither prime nor composite. 2, 3, 5, 7, 11 are prime numbers." },
+            { "step": 4, "text": "Look at your class list for students with roll numbers 4, 6, 8, 9, 10." }
+          ],
+          "points": 10,
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "sectionId": "classwork",
+      "title": "Exercise 1.1 — General Section (Classwork)",
+      "questions": [
+        {
+          "id": "ex1-q1",
+          "number": "1",
+          "type": "multiple-select",
+          "section": "classwork",
+          "question": "Let's tick ($\\checkmark$) the well-defined collections.",
+          "options": [
+            { "id": "a", "text": "A collection of tasty fruits." },
+            { "id": "b", "text": "A collection of fruits." },
+            { "id": "c", "text": "A collection of long rivers of Nepal." },
+            { "id": "d", "text": "A collection of rivers of Nepal." }
+          ],
+          "correctAnswer": ["b", "d"],
+          "answerMode": "set",
+          "hint": "A collection is well-defined if there is NO disagreement about whether an object belongs to it.",
+          "hintSteps": [
+            { "text": "'Tasty' — subjective. Different people find different fruits tasty → NOT well-defined." },
+            { "text": "'Fruits' — objective. We can define what a fruit is scientifically → well-defined ✓" },
+            { "text": "'Long rivers' — how long is 'long'? No fixed rule → NOT well-defined." },
+            { "text": "'Rivers of Nepal' — we can list all rivers in Nepal from geography → well-defined ✓" }
+          ],
+          "solution": "Well-defined collections: (b) A collection of fruits, and (d) A collection of rivers of Nepal.\n\n(a) 'Tasty' depends on personal preference — NOT well-defined.\n(c) 'Long rivers' has no fixed definition of 'long' — NOT well-defined.",
+          "solutionSteps": [
+            { "step": 1, "text": "(a) Tasty fruits → 'tasty' is subjective → NOT well-defined." },
+            { "step": 2, "text": "(b) Fruits → every scientist/person agrees on what fruits are → WELL-DEFINED ✓" },
+            { "step": 3, "text": "(c) Long rivers of Nepal → 'long' has no fixed measurement → NOT well-defined." },
+            { "step": 4, "text": "(d) Rivers of Nepal → we can look up all rivers of Nepal in a geography textbook → WELL-DEFINED ✓" }
+          ],
+          "points": 20,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2a",
+          "groupId": "ex1-q2",
+          "number": "2a",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $4 \\in N$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "true",
+          "answerMode": "exact",
+          "hint": "N = {1, 2, 3, 4, 5}. Is 4 listed as a member of N?",
+          "hintSteps": [
+            { "text": "N = {1, 2, 3, 4, 5}" },
+            { "text": "Look for 4 in the list: 1, 2, 3, **4**, 5. Yes, 4 is there!" },
+            { "text": "∈ means 'belongs to'. So 4 ∈ N means '4 belongs to N'." }
+          ],
+          "solution": "TRUE. $4 \\in N$ because $N = \\{1, 2, 3, 4, 5\\}$ and 4 is indeed a member of N.",
+          "solutionSteps": [
+            { "step": 1, "text": "N = {1, 2, 3, 4, 5}" },
+            { "step": 2, "text": "Check if 4 is in N: 1 ✗, 2 ✗, 3 ✗, 4 ✓" },
+            { "step": 3, "text": "4 ∈ N → TRUE" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2b",
+          "groupId": "ex1-q2",
+          "number": "2b",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $4 \\in O$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "false",
+          "answerMode": "exact",
+          "hint": "O = {1, 3, 5, 7, 9}. Look carefully — is 4 listed anywhere in O?",
+          "hintSteps": [
+            { "text": "O = {1, 3, 5, 7, 9} — these are all ODD numbers." },
+            { "text": "4 is an even number. Even numbers are NOT in O." },
+            { "text": "Since 4 is not in O, 4 ∈ O is FALSE." }
+          ],
+          "solution": "FALSE. $4 \\notin O$ because $O = \\{1, 3, 5, 7, 9\\}$ and 4 is not a member of O. (O contains only odd numbers.)",
+          "solutionSteps": [
+            { "step": 1, "text": "O = {1, 3, 5, 7, 9}" },
+            { "step": 2, "text": "Check if 4 is in O: 1 ✗, 3 ✗, 5 ✗, 7 ✗, 9 ✗. Not found!" },
+            { "step": 3, "text": "4 ∉ O → 4 ∈ O is FALSE" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2c",
+          "groupId": "ex1-q2",
+          "number": "2c",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $5 \\notin N$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "false",
+          "answerMode": "exact",
+          "hint": "N = {1, 2, 3, 4, 5}. The symbol ∉ means 'does NOT belong to'. Is 5 really NOT in N?",
+          "hintSteps": [
+            { "text": "∉ means 'is not a member of'." },
+            { "text": "N = {1, 2, 3, 4, 5} — look for 5: 1, 2, 3, 4, **5** — yes, 5 IS in N!" },
+            { "text": "Since 5 IS in N, the statement '5 ∉ N' is FALSE." }
+          ],
+          "solution": "FALSE. $5 \\in N$ (5 DOES belong to N). The statement $5 \\notin N$ is incorrect because $N = \\{1, 2, 3, 4, 5\\}$ and 5 is clearly the last member.",
+          "solutionSteps": [
+            { "step": 1, "text": "N = {1, 2, 3, 4, 5}" },
+            { "step": 2, "text": "Is 5 in N? Yes! 5 is the 5th element." },
+            { "step": 3, "text": "So 5 ∈ N (not ∉). The statement 5 ∉ N is FALSE." }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2d",
+          "groupId": "ex1-q2",
+          "number": "2d",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $7 \\in O$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "true",
+          "answerMode": "exact",
+          "hint": "O = {1, 3, 5, 7, 9}. Check if 7 is listed inside the set.",
+          "hintSteps": [
+            { "text": "O = {1, 3, 5, 7, 9}" },
+            { "text": "Go through: 1, 3, 5, **7**, 9 — yes, 7 is the 4th element!" }
+          ],
+          "solution": "TRUE. $7 \\in O$ because $O = \\{1, 3, 5, 7, 9\\}$ and 7 is the 4th member of O.",
+          "solutionSteps": [
+            { "step": 1, "text": "O = {1, 3, 5, 7, 9}" },
+            { "step": 2, "text": "Check if 7 is in O: 1, 3, 5, 7 ✓" },
+            { "step": 3, "text": "7 ∈ O → TRUE" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2e",
+          "groupId": "ex1-q2",
+          "number": "2e",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $6 \\notin N$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "true",
+          "answerMode": "exact",
+          "hint": "N = {1, 2, 3, 4, 5}. The ∉ symbol means 'does not belong to'. Is 6 listed in N?",
+          "hintSteps": [
+            { "text": "∉ means 'is not a member of'." },
+            { "text": "N = {1, 2, 3, 4, 5} — check for 6: not here!" },
+            { "text": "Since 6 is NOT in N, the statement '6 ∉ N' is TRUE." }
+          ],
+          "solution": "TRUE. $6 \\notin N$ because $N = \\{1, 2, 3, 4, 5\\}$ and 6 is not a member of N. N only goes up to 5.",
+          "solutionSteps": [
+            { "step": 1, "text": "N = {1, 2, 3, 4, 5}" },
+            { "step": 2, "text": "Check if 6 is in N: 1, 2, 3, 4, 5 — 6 is NOT here." },
+            { "step": 3, "text": "6 ∉ N → TRUE" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q2f",
+          "groupId": "ex1-q2",
+          "number": "2f",
+          "type": "true-false",
+          "section": "classwork",
+          "context": "If $N = \\{1, 2, 3, 4, 5\\}$ and $O = \\{1, 3, 5, 7, 9\\}$",
+          "question": "Is $1 \\in O$ true or false?",
+          "options": [
+            { "id": "true", "text": "True" },
+            { "id": "false", "text": "False" }
+          ],
+          "correctAnswer": "true",
+          "answerMode": "exact",
+          "hint": "O = {1, 3, 5, 7, 9}. Check the very first element!",
+          "hintSteps": [
+            { "text": "O = {1, 3, 5, 7, 9}" },
+            { "text": "The very first element is **1**. So yes, 1 ∈ O." }
+          ],
+          "solution": "TRUE. $1 \\in O$ because $O = \\{1, 3, 5, 7, 9\\}$ and 1 is the first member of O.",
+          "solutionSteps": [
+            { "step": 1, "text": "O = {1, 3, 5, 7, 9}" },
+            { "step": 2, "text": "1 is the first element → 1 ∈ O → TRUE" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3a",
+          "groupId": "ex1-q3",
+          "number": "3a",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$6$ _____ $E$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "in",
+          "answerMode": "exact",
+          "hint": "E = {2, 4, 6, 8}. Is 6 listed inside E?",
+          "hintSteps": [
+            { "text": "E = {2, 4, 6, 8}" },
+            { "text": "Is 6 there? 2, 4, **6** ✓ — yes!" }
+          ],
+          "solution": "$6 \\in E$ because $E = \\{2, 4, 6, 8\\}$ and 6 is the third member of E.",
+          "solutionSteps": [
+            { "step": 1, "text": "E = {2, 4, 6, 8}" },
+            { "step": 2, "text": "Check for 6: 2, 4, 6 ✓ — found!" },
+            { "step": 3, "text": "6 ∈ E" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3b",
+          "groupId": "ex1-q3",
+          "number": "3b",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$3$ _____ $E$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "notin",
+          "answerMode": "exact",
+          "hint": "E = {2, 4, 6, 8}. Is 3 in this list? E only contains even numbers!",
+          "hintSteps": [
+            { "text": "E = {2, 4, 6, 8} — all even numbers." },
+            { "text": "3 is an odd number → it cannot be in E." }
+          ],
+          "solution": "$3 \\notin E$ because $E = \\{2, 4, 6, 8\\}$ contains only even numbers, and 3 is an odd number.",
+          "solutionSteps": [
+            { "step": 1, "text": "E = {2, 4, 6, 8}" },
+            { "step": 2, "text": "Check for 3: 2, 4, 6, 8 — 3 is NOT here." },
+            { "step": 3, "text": "3 ∉ E" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3c",
+          "groupId": "ex1-q3",
+          "number": "3c",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$5$ _____ $W$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "notin",
+          "answerMode": "exact",
+          "hint": "W = {0, 1, 2, 3, 4}. W only goes up to 4. Is 5 there?",
+          "hintSteps": [
+            { "text": "W = {0, 1, 2, 3, 4}" },
+            { "text": "The largest element is 4. 5 is greater than 4 → 5 is not in W." }
+          ],
+          "solution": "$5 \\notin W$ because $W = \\{0, 1, 2, 3, 4\\}$ and 5 is not a member (W stops at 4).",
+          "solutionSteps": [
+            { "step": 1, "text": "W = {0, 1, 2, 3, 4}" },
+            { "step": 2, "text": "Check for 5: 0, 1, 2, 3, 4 — 5 is NOT there." },
+            { "step": 3, "text": "5 ∉ W" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3d",
+          "groupId": "ex1-q3",
+          "number": "3d",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$1$ _____ $W$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "in",
+          "answerMode": "exact",
+          "hint": "W = {0, 1, 2, 3, 4}. Check the second element.",
+          "hintSteps": [
+            { "text": "W = {0, 1, 2, 3, 4}" },
+            { "text": "1 is the second element of W → it belongs!" }
+          ],
+          "solution": "$1 \\in W$ because $W = \\{0, 1, 2, 3, 4\\}$ and 1 is the second member.",
+          "solutionSteps": [
+            { "step": 1, "text": "W = {0, 1, 2, 3, 4}" },
+            { "step": 2, "text": "1 is the 2nd element → 1 ∈ W" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3e",
+          "groupId": "ex1-q3",
+          "number": "3e",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$4$ _____ $W$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "in",
+          "answerMode": "exact",
+          "hint": "W = {0, 1, 2, 3, 4}. Is 4 the last element of W?",
+          "hintSteps": [
+            { "text": "W = {0, 1, 2, 3, 4}" },
+            { "text": "4 is the last element of W → it belongs!" }
+          ],
+          "solution": "$4 \\in W$ because $W = \\{0, 1, 2, 3, 4\\}$ and 4 is the last (5th) member.",
+          "solutionSteps": [
+            { "step": 1, "text": "W = {0, 1, 2, 3, 4}" },
+            { "step": 2, "text": "4 is the 5th element → 4 ∈ W" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q3f",
+          "groupId": "ex1-q3",
+          "number": "3f",
+          "type": "symbol-fill",
+          "section": "classwork",
+          "context": "If $W = \\{0, 1, 2, 3, 4\\}$ and $E = \\{2, 4, 6, 8\\}$",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$7$ _____ $E$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "notin",
+          "answerMode": "exact",
+          "hint": "E = {2, 4, 6, 8}. E only has even numbers. Is 7 even?",
+          "hintSteps": [
+            { "text": "E = {2, 4, 6, 8} — all even." },
+            { "text": "7 is odd → cannot be in E." }
+          ],
+          "solution": "$7 \\notin E$ because $E = \\{2, 4, 6, 8\\}$ contains only even numbers, and 7 is odd.",
+          "solutionSteps": [
+            { "step": 1, "text": "E = {2, 4, 6, 8}" },
+            { "step": 2, "text": "7 is odd, E only has even numbers → 7 ∉ E" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q4a",
+          "groupId": "ex1-q4",
+          "number": "4a",
+          "type": "text-input",
+          "section": "classwork",
+          "question": "Let's say and write the members of these sets in listing method.\n\n$A = \\{\\text{prime numbers between 10 and 20}\\}$\n\n$A =$ ……………",
+          "correctAnswer": "11, 13, 17, 19",
+          "answerMode": "set",
+          "expectedElements": ["11", "13", "17", "19"],
+          "hint": "Check each number from 11 to 19. A prime number has exactly 2 factors: 1 and itself.",
+          "hintSteps": [
+            { "text": "Numbers between 10 and 20 (exclusive): 11, 12, 13, 14, 15, 16, 17, 18, 19." },
+            { "text": "11 → prime ✓. 12 = 2×6 → not prime. 13 → prime ✓. 14 = 2×7 → not prime." },
+            { "text": "15 = 3×5 → not prime. 16 = 4×4 → not prime. 17 → prime ✓. 18 = 2×9 → not prime. 19 → prime ✓." }
+          ],
+          "solution": "$A = \\{11, 13, 17, 19\\}$\n\nPrime numbers between 10 and 20 are: 11, 13, 17, and 19.",
+          "solutionSteps": [
+            { "step": 1, "text": "Check 11: factors are 1 and 11 only → PRIME ✓" },
+            { "step": 2, "text": "Check 12: 12 = 2×6 → NOT prime" },
+            { "step": 3, "text": "Check 13: factors are 1 and 13 only → PRIME ✓" },
+            { "step": 4, "text": "Check 14: 14 = 2×7 → NOT prime" },
+            { "step": 5, "text": "Check 15: 15 = 3×5 → NOT prime" },
+            { "step": 6, "text": "Check 16: 16 = 2×8 → NOT prime" },
+            { "step": 7, "text": "Check 17: factors are 1 and 17 only → PRIME ✓" },
+            { "step": 8, "text": "Check 18: 18 = 2×9 → NOT prime" },
+            { "step": 9, "text": "Check 19: factors are 1 and 19 only → PRIME ✓" },
+            { "step": 10, "text": "A = {11, 13, 17, 19}" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q4b",
+          "groupId": "ex1-q4",
+          "number": "4b",
+          "type": "text-input",
+          "section": "classwork",
+          "question": "Let's say and write the members of these sets in listing method.\n\n$B = \\{\\text{letters of the word 'elephant'}\\}$\n\n$B =$ ……………",
+          "correctAnswer": "e, l, p, h, a, n, t",
+          "answerMode": "set",
+          "expectedElements": ["e", "l", "p", "h", "a", "n", "t"],
+          "hint": "In a set, each element appears only once even if it appears multiple times in the word. List each UNIQUE letter.",
+          "hintSteps": [
+            { "text": "The word 'elephant' has letters: e, l, e, p, h, a, n, t." },
+            { "text": "In a set, no repetition! Remove the repeated 'e'." },
+            { "text": "Unique letters: e, l, p, h, a, n, t" }
+          ],
+          "solution": "$B = \\{e, l, p, h, a, n, t\\}$\n\nThe word 'elephant' = e-l-e-p-h-a-n-t. The letter 'e' appears twice but in a set we write it only once.",
+          "solutionSteps": [
+            { "step": 1, "text": "Spell out 'elephant': e, l, e, p, h, a, n, t" },
+            { "step": 2, "text": "Identify unique letters: e (appears twice, keep once), l, p, h, a, n, t" },
+            { "step": 3, "text": "B = {e, l, p, h, a, n, t}" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q4c",
+          "groupId": "ex1-q4",
+          "number": "4c",
+          "type": "text-input",
+          "section": "classwork",
+          "question": "Let's say and write the members of these sets in listing method.\n\n$C = \\{x : x \\text{ is an odd number less than } 5\\}$\n\n$C =$ ……………",
+          "correctAnswer": "1, 3",
+          "answerMode": "set",
+          "expectedElements": ["1", "3"],
+          "hint": "List all odd numbers that are less than 5. Remember, odd numbers are 1, 3, 5, 7...",
+          "hintSteps": [
+            { "text": "Odd numbers: 1, 3, 5, 7, 9..." },
+            { "text": "We need odd numbers LESS THAN 5: so only 1 and 3 (since 5 is not less than 5)." }
+          ],
+          "solution": "$C = \\{1, 3\\}$\n\nOdd numbers less than 5 are 1 and 3. (5 itself is not included because 5 is not less than 5.)",
+          "solutionSteps": [
+            { "step": 1, "text": "Odd numbers: 1, 3, 5, 7, ..." },
+            { "step": 2, "text": "Filter: less than 5 → 1 ✓, 3 ✓, 5 ✗ (not less than 5)" },
+            { "step": 3, "text": "C = {1, 3}" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q4d",
+          "groupId": "ex1-q4",
+          "number": "4d",
+          "type": "text-input",
+          "section": "classwork",
+          "question": "Let's say and write the members of these sets in listing method.\n\n$D = \\{y : y \\text{ is a factor of } 12\\}$\n\n$D =$ ……………",
+          "correctAnswer": "1, 2, 3, 4, 6, 12",
+          "answerMode": "set",
+          "expectedElements": ["1", "2", "3", "4", "6", "12"],
+          "hint": "Factors of 12 are all numbers that divide 12 evenly (no remainder). Start from 1 and check each number.",
+          "hintSteps": [
+            { "text": "Divide 12 by each number and check if the remainder is 0." },
+            { "text": "12 ÷ 1 = 12 ✓, 12 ÷ 2 = 6 ✓, 12 ÷ 3 = 4 ✓, 12 ÷ 4 = 3 ✓, 12 ÷ 5 = 2 rem 2 ✗, 12 ÷ 6 = 2 ✓." },
+            { "text": "Continue: 12 ÷ 7, 8, 9, 10, 11 all leave remainders. 12 ÷ 12 = 1 ✓" }
+          ],
+          "solution": "$D = \\{1, 2, 3, 4, 6, 12\\}$\n\nFactors of 12 are: 1, 2, 3, 4, 6, and 12.",
+          "solutionSteps": [
+            { "step": 1, "text": "12 ÷ 1 = 12 → 1 is a factor ✓" },
+            { "step": 2, "text": "12 ÷ 2 = 6 → 2 is a factor ✓" },
+            { "step": 3, "text": "12 ÷ 3 = 4 → 3 is a factor ✓" },
+            { "step": 4, "text": "12 ÷ 4 = 3 → 4 is a factor ✓" },
+            { "step": 5, "text": "12 ÷ 5 = 2 remainder 2 → 5 is NOT a factor" },
+            { "step": 6, "text": "12 ÷ 6 = 2 → 6 is a factor ✓" },
+            { "step": 7, "text": "12 ÷ 12 = 1 → 12 is a factor ✓" },
+            { "step": 8, "text": "D = {1, 2, 3, 4, 6, 12}" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "sectionId": "creative",
+      "title": "Exercise 1.1 — Creative Section",
+      "questions": [
+        {
+          "id": "ex1-q5a",
+          "groupId": "ex1-q5",
+          "number": "5a",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "What is a set? Give an example of a set.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "A set is about collecting objects that share a common property. The key word is 'well-defined'.",
+          "hintSteps": [
+            { "text": "Think about what makes a collection a 'set' versus just a bunch of things." },
+            { "text": "Key idea: we must be able to clearly say what belongs and what doesn't." }
+          ],
+          "solution": "A set is a well-defined collection of objects or elements. 'Well-defined' means we can clearly determine whether any given object belongs to the set or not — with no confusion or personal opinion.\n\nExample: A = {1, 2, 3, 4, 5} is a set of the first 5 natural numbers.\nExample: V = {a, e, i, o, u} is the set of vowels in the English alphabet.",
+          "solutionSteps": [
+            { "step": 1, "text": "Definition: A set is a well-defined collection of objects/elements." },
+            { "step": 2, "text": "'Well-defined' = no ambiguity; every object either belongs or doesn't belong." },
+            { "step": 3, "text": "Sets are named using capital letters: A, B, C, ..." },
+            { "step": 4, "text": "Elements are written inside { } separated by commas." },
+            { "step": 5, "text": "Example: A = {2, 4, 6, 8} — the set of even numbers less than 10." }
+          ],
+          "points": 20,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q5b",
+          "groupId": "ex1-q5",
+          "number": "5b",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Is the collection of nice Nepali songs a set? Why?",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Ask yourself: can two people disagree about which songs are 'nice'? If yes, the collection is NOT well-defined.",
+          "hintSteps": [
+            { "text": "What does 'nice' mean? Is it measurable or objective?" },
+            { "text": "A song that is 'nice' to one person may not be nice to another." },
+            { "text": "Because there is no fixed rule, this collection is NOT well-defined." }
+          ],
+          "solution": "No, the collection of 'nice Nepali songs' is NOT a set.\n\nReason: The word 'nice' is subjective — it depends on personal taste and opinion. A song that one person finds nice may not be nice to another. Since different people would include different songs, the collection is NOT well-defined, and therefore it is not a set.",
+          "solutionSteps": [
+            { "step": 1, "text": "For a set: the collection must be well-defined (clear, objective membership)." },
+            { "step": 2, "text": "'Nice' is a subjective word — it depends on personal preference." },
+            { "step": 3, "text": "Two people may disagree on what songs are 'nice'." },
+            { "step": 4, "text": "Therefore, this collection is NOT well-defined → it is NOT a set." }
+          ],
+          "points": 20,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q5c",
+          "groupId": "ex1-q5",
+          "number": "5c",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Write three methods of writing sets. Give one example of each method.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "There are 3 ways to write a set: (1) Descriptive method, (2) Listing/Roster method, (3) Set-builder method.",
+          "hintSteps": [
+            { "text": "Method 1: Describe the set in words (Descriptive method)." },
+            { "text": "Method 2: List all members inside { } (Listing/Roster method)." },
+            { "text": "Method 3: Use a rule: A = {x : x satisfies some condition} (Set-builder method)." }
+          ],
+          "solution": "Three methods of writing sets:\n\n1. Descriptive Method: Describe the set in words.\n   Example: 'The set of vowels in the English alphabet.'\n\n2. Listing (Roster) Method: List all members inside { }.\n   Example: V = {a, e, i, o, u}\n\n3. Set-builder Method: Use a rule/condition.\n   Example: V = {x : x is a vowel in the English alphabet}",
+          "solutionSteps": [
+            { "step": 1, "text": "Descriptive Method: Write a sentence describing the set. Example: 'A is the set of prime numbers less than 10.'" },
+            { "step": 2, "text": "Listing (Roster) Method: List each element. Example: A = {2, 3, 5, 7}" },
+            { "step": 3, "text": "Set-builder Method: Use {x : condition on x}. Example: A = {x : x is a prime number, x < 10}" }
+          ],
+          "points": 20,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q5d",
+          "groupId": "ex1-q5",
+          "number": "5d",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "How do we write a set in set-builder method?",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Set-builder method uses a variable and a rule. The format is: A = {x : x satisfies a condition}.",
+          "hintSteps": [
+            { "text": "The format is: A = {x : rule for x}" },
+            { "text": "The symbol ':' means 'such that' or 'where'." },
+            { "text": "Example: {x : x is a natural number less than 5} = {1, 2, 3, 4}" }
+          ],
+          "solution": "In set-builder method, we write: A = {x : x satisfies some condition}\n\n• 'x' is a variable representing a general element.\n• ':' means 'such that'.\n• The condition after ':' defines what elements belong.\n\nExample: A = {x : x is an even number, x < 10} represents the set {2, 4, 6, 8}.",
+          "solutionSteps": [
+            { "step": 1, "text": "Format: A = {x : condition}" },
+            { "step": 2, "text": "x is a variable (could also use y, n, etc.)" },
+            { "step": 3, "text": "':' means 'such that'" },
+            { "step": 4, "text": "The condition states the rule every element must satisfy." },
+            { "step": 5, "text": "Example: B = {y : y is a factor of 12} = {1, 2, 3, 4, 6, 12}" }
+          ],
+          "points": 20,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q6a",
+          "groupId": "ex1-q6",
+          "number": "6a",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\n9 belongs to the set N.",
+          "correctAnswer": "9 ∈ N",
+          "answerMode": "notation",
+          "hint": "Use the symbol ∈ for 'belongs to'. Format: [element] ∈ [set name]",
+          "hintSteps": [
+            { "text": "'belongs to' = ∈" },
+            { "text": "Element is 9, Set name is N." },
+            { "text": "Write: 9 ∈ N" }
+          ],
+          "solution": "$9 \\in N$\n\nThe symbol ∈ means 'belongs to' or 'is an element of'.",
+          "solutionSteps": [
+            { "step": 1, "text": "'Belongs to' is written as ∈" },
+            { "step": 2, "text": "Element = 9, Set = N" },
+            { "step": 3, "text": "Answer: 9 ∈ N" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q6b",
+          "groupId": "ex1-q6",
+          "number": "6b",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\nu is a member of set V.",
+          "correctAnswer": "u ∈ V",
+          "answerMode": "notation",
+          "hint": "Use ∈ for 'is a member of'. Format: [element] ∈ [set name]",
+          "hintSteps": [
+            { "text": "'is a member of' = ∈" },
+            { "text": "Element is u, Set is V." },
+            { "text": "Write: u ∈ V" }
+          ],
+          "solution": "$u \\in V$",
+          "solutionSteps": [
+            { "step": 1, "text": "'Is a member of' = ∈" },
+            { "step": 2, "text": "Answer: u ∈ V" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q6c",
+          "groupId": "ex1-q6",
+          "number": "6c",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\n3 is not an element of Z.",
+          "correctAnswer": "3 ∉ Z",
+          "answerMode": "notation",
+          "hint": "Use ∉ for 'is not an element of'. Format: [element] ∉ [set name]",
+          "hintSteps": [
+            { "text": "'is not an element of' = ∉" },
+            { "text": "Element is 3, Set is Z." },
+            { "text": "Write: 3 ∉ Z" }
+          ],
+          "solution": "$3 \\notin Z$",
+          "solutionSteps": [
+            { "step": 1, "text": "'Is not an element of' = ∉" },
+            { "step": 2, "text": "Answer: 3 ∉ Z" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q6d",
+          "groupId": "ex1-q6",
+          "number": "6d",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\n7 does not belong to $\\{2, 4, 6, 8\\}$.",
+          "correctAnswer": "7 ∉ {2, 4, 6, 8}",
+          "answerMode": "notation",
+          "hint": "Use ∉ for 'does not belong to'. Format: [element] ∉ {list of elements}",
+          "hintSteps": [
+            { "text": "'Does not belong to' = ∉" },
+            { "text": "Element is 7, Set is {2, 4, 6, 8}." },
+            { "text": "Write: 7 ∉ {2, 4, 6, 8}" }
+          ],
+          "solution": "$7 \\notin \\{2, 4, 6, 8\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "'Does not belong to' = ∉" },
+            { "step": 2, "text": "Answer: 7 ∉ {2, 4, 6, 8}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q6e",
+          "groupId": "ex1-q6",
+          "number": "6e",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\n'e' belongs to $\\{n, e, p, a, l\\}$.",
+          "correctAnswer": "e ∈ {n, e, p, a, l}",
+          "answerMode": "notation",
+          "hint": "Use ∈ for 'belongs to'. The set {n, e, p, a, l} spells NEPAL!",
+          "hintSteps": [
+            { "text": "'Belongs to' = ∈" },
+            { "text": "Element is 'e', Set is {n, e, p, a, l}." },
+            { "text": "Write: e ∈ {n, e, p, a, l}" }
+          ],
+          "solution": "$e \\in \\{n, e, p, a, l\\}$\n\nNote: {n, e, p, a, l} are the letters of the word 'NEPAL'!",
+          "solutionSteps": [
+            { "step": 1, "text": "'Belongs to' = ∈" },
+            { "step": 2, "text": "Answer: e ∈ {n, e, p, a, l}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q6f",
+          "groupId": "ex1-q6",
+          "number": "6f",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's write the following membership or non-membership using set notation symbols.\n\n8 is not a member of $\\{1, 3, 5, 7, 9\\}$.",
+          "correctAnswer": "8 ∉ {1, 3, 5, 7, 9}",
+          "answerMode": "notation",
+          "hint": "Use ∉ for 'is not a member of'. The set {1,3,5,7,9} has only odd numbers, and 8 is even.",
+          "hintSteps": [
+            { "text": "'Is not a member of' = ∉" },
+            { "text": "Element is 8, Set is {1, 3, 5, 7, 9}." },
+            { "text": "Write: 8 ∉ {1, 3, 5, 7, 9}" }
+          ],
+          "solution": "$8 \\notin \\{1, 3, 5, 7, 9\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "'Is not a member of' = ∉" },
+            { "step": 2, "text": "Answer: 8 ∉ {1, 3, 5, 7, 9}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q7a",
+          "groupId": "ex1-q7",
+          "number": "7a",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's describe the following sets in listing method.\n\n$W = \\{\\text{the whole numbers less than } 6\\}$",
+          "correctAnswer": "0, 1, 2, 3, 4, 5",
+          "answerMode": "set",
+          "expectedElements": ["0", "1", "2", "3", "4", "5"],
+          "hint": "Whole numbers start from 0 (unlike natural numbers which start from 1). List them from 0 up to (but not including) 6.",
+          "hintSteps": [
+            { "text": "Whole numbers: 0, 1, 2, 3, 4, 5, 6, 7, ..." },
+            { "text": "We need those LESS THAN 6: 0, 1, 2, 3, 4, 5 (6 is not included)." }
+          ],
+          "solution": "$W = \\{0, 1, 2, 3, 4, 5\\}$\n\nWhole numbers start from 0. Those less than 6 are: 0, 1, 2, 3, 4, 5.",
+          "solutionSteps": [
+            { "step": 1, "text": "Whole numbers = {0, 1, 2, 3, 4, 5, 6, ...}" },
+            { "step": 2, "text": "Less than 6: stop before 6 → {0, 1, 2, 3, 4, 5}" }
+          ],
+          "points": 15,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q7b",
+          "groupId": "ex1-q7",
+          "number": "7b",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's describe the following sets in listing method.\n\n$M = \\{\\text{the first five multiples of } 4\\}$",
+          "correctAnswer": "4, 8, 12, 16, 20",
+          "answerMode": "set",
+          "expectedElements": ["4", "8", "12", "16", "20"],
+          "hint": "Multiples of 4: 4×1, 4×2, 4×3, 4×4, 4×5. Calculate each one.",
+          "hintSteps": [
+            { "text": "4 × 1 = 4" },
+            { "text": "4 × 2 = 8, 4 × 3 = 12, 4 × 4 = 16, 4 × 5 = 20" }
+          ],
+          "solution": "$M = \\{4, 8, 12, 16, 20\\}$\n\nFirst five multiples of 4: 4×1=4, 4×2=8, 4×3=12, 4×4=16, 4×5=20.",
+          "solutionSteps": [
+            { "step": 1, "text": "4 × 1 = 4" },
+            { "step": 2, "text": "4 × 2 = 8" },
+            { "step": 3, "text": "4 × 3 = 12" },
+            { "step": 4, "text": "4 × 4 = 16" },
+            { "step": 5, "text": "4 × 5 = 20" },
+            { "step": 6, "text": "M = {4, 8, 12, 16, 20}" }
+          ],
+          "points": 15,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q7c",
+          "groupId": "ex1-q7",
+          "number": "7c",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's describe the following sets in listing method.\n\n$A = \\{\\text{the letters of the word 'MATHEMATICS'}\\}$",
+          "correctAnswer": "M, A, T, H, E, I, C, S",
+          "answerMode": "set",
+          "expectedElements": ["m", "a", "t", "h", "e", "i", "c", "s"],
+          "hint": "Spell out MATHEMATICS and remove repeated letters. In a set, each element appears only ONCE.",
+          "hintSteps": [
+            { "text": "MATHEMATICS: M-A-T-H-E-M-A-T-I-C-S" },
+            { "text": "M appears twice, A appears twice, T appears twice — keep each only once." },
+            { "text": "Unique letters: M, A, T, H, E, I, C, S" }
+          ],
+          "solution": "$A = \\{M, A, T, H, E, I, C, S\\}$\n\nMATHEMATICS = M,A,T,H,E,M,A,T,I,C,S. Unique letters (each once): M, A, T, H, E, I, C, S.",
+          "solutionSteps": [
+            { "step": 1, "text": "Spell out: M-A-T-H-E-M-A-T-I-C-S (11 letters total)" },
+            { "step": 2, "text": "M appears at positions 1 and 6 → keep once: M" },
+            { "step": 3, "text": "A appears at positions 2 and 7 → keep once: A" },
+            { "step": 4, "text": "T appears at positions 3 and 8 → keep once: T" },
+            { "step": 5, "text": "H (once), E (once), I (once), C (once), S (once)" },
+            { "step": 6, "text": "A = {M, A, T, H, E, I, C, S} — 8 unique letters" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q7d",
+          "groupId": "ex1-q7",
+          "number": "7d",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's describe the following sets in listing method.\n\n$P = \\{x : x \\text{ is a prime number, } x < 20\\}$",
+          "correctAnswer": "2, 3, 5, 7, 11, 13, 17, 19",
+          "answerMode": "set",
+          "expectedElements": ["2", "3", "5", "7", "11", "13", "17", "19"],
+          "hint": "List all prime numbers less than 20. Check each number from 2 onwards.",
+          "hintSteps": [
+            { "text": "Start from 2 and check: 2 ✓, 3 ✓, 4=2×2 ✗, 5 ✓, 6=2×3 ✗, 7 ✓..." },
+            { "text": "Continue: 8,9,10 not prime. 11 ✓, 12 not, 13 ✓, 14,15,16 not, 17 ✓, 18 not, 19 ✓" }
+          ],
+          "solution": "$P = \\{2, 3, 5, 7, 11, 13, 17, 19\\}$\n\nPrime numbers less than 20 are: 2, 3, 5, 7, 11, 13, 17, 19.",
+          "solutionSteps": [
+            { "step": 1, "text": "2 → prime ✓, 3 → prime ✓, 4=2×2 → not prime, 5 → prime ✓" },
+            { "step": 2, "text": "6=2×3 → not, 7 → prime ✓, 8,9,10 → not prime" },
+            { "step": 3, "text": "11 → prime ✓, 12 → not, 13 → prime ✓, 14,15,16 → not" },
+            { "step": 4, "text": "17 → prime ✓, 18 → not, 19 → prime ✓" },
+            { "step": 5, "text": "P = {2, 3, 5, 7, 11, 13, 17, 19}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q7e",
+          "groupId": "ex1-q7",
+          "number": "7e",
+          "type": "text-input",
+          "section": "creative",
+          "question": "Let's describe the following sets in listing method.\n\n$B = \\{y : y \\text{ is a composite number, } y < 10\\}$",
+          "correctAnswer": "4, 6, 8, 9",
+          "answerMode": "set",
+          "expectedElements": ["4", "6", "8", "9"],
+          "hint": "Composite numbers have more than 2 factors. Check 2–9: which ones are NOT prime (and not 1)?",
+          "hintSteps": [
+            { "text": "1 is neither prime nor composite." },
+            { "text": "Prime numbers less than 10: 2, 3, 5, 7 — these are NOT composite." },
+            { "text": "Remaining numbers less than 10 (excluding 1 and primes): 4, 6, 8, 9 — these are composite." }
+          ],
+          "solution": "$B = \\{4, 6, 8, 9\\}$\n\nComposite numbers less than 10: 4 (=2×2), 6 (=2×3), 8 (=2×4), 9 (=3×3).",
+          "solutionSteps": [
+            { "step": 1, "text": "1 → neither prime nor composite" },
+            { "step": 2, "text": "2 → prime. 3 → prime. 4 = 2×2 → COMPOSITE ✓" },
+            { "step": 3, "text": "5 → prime. 6 = 2×3 → COMPOSITE ✓. 7 → prime." },
+            { "step": 4, "text": "8 = 2×4 → COMPOSITE ✓. 9 = 3×3 → COMPOSITE ✓" },
+            { "step": 5, "text": "B = {4, 6, 8, 9}" }
+          ],
+          "points": 20,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q8a",
+          "groupId": "ex1-q8",
+          "number": "8a",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$A = \\{\\text{क, ख, ग, घ, ङ}\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "These are the first five letters of the Nepali alphabet (Barnamala). Describe what they are in words.",
+          "hintSteps": [
+            { "text": "Identify the letters: क, ख, ग, घ, ङ are the first five letters of the Nepali Barnamala." },
+            { "text": "Write a sentence describing this: 'A is the set of...'" }
+          ],
+          "solution": "A = The set of the first five letters of the Nepali Barnamala (alphabet).",
+          "solutionSteps": [
+            { "step": 1, "text": "Identify: क, ख, ग, घ, ङ are the 1st, 2nd, 3rd, 4th, and 5th letters of the Nepali Barnamala." },
+            { "step": 2, "text": "Descriptive form: 'A is the set of the first five letters of the Nepali Barnamala.'" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q8b",
+          "groupId": "ex1-q8",
+          "number": "8b",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$N = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "These are natural numbers. What is the range? From 1 to 9.",
+          "hintSteps": [
+            { "text": "All natural numbers from 1 to 9." },
+            { "text": "Or: natural numbers less than 10." }
+          ],
+          "solution": "N = The set of natural numbers from 1 to 9.\n(Alternative: The set of natural numbers less than 10.)",
+          "solutionSteps": [
+            { "step": 1, "text": "Identify the elements: 1, 2, 3, 4, 5, 6, 7, 8, 9" },
+            { "step": 2, "text": "These are natural numbers from 1 through 9." },
+            { "step": 3, "text": "Answer: 'N is the set of natural numbers less than 10.' or 'N is the set of natural numbers from 1 to 9.'" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q8c",
+          "groupId": "ex1-q8",
+          "number": "8c",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$P = \\{2, 3, 5, 7\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Are 2, 3, 5, 7 all prime? Yes! They are all prime numbers less than 10.",
+          "hintSteps": [
+            { "text": "2 → prime, 3 → prime, 5 → prime, 7 → prime." },
+            { "text": "They are all prime numbers less than 10." }
+          ],
+          "solution": "P = The set of prime numbers less than 10.",
+          "solutionSteps": [
+            { "step": 1, "text": "2, 3, 5, 7 are all prime numbers." },
+            { "step": 2, "text": "They are all less than 10." },
+            { "step": 3, "text": "Answer: 'P is the set of prime numbers less than 10.'" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q8d",
+          "groupId": "ex1-q8",
+          "number": "8d",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$V = \\{a, e, i, o, u\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "a, e, i, o, u are the vowels in the English alphabet.",
+          "hintSteps": [
+            { "text": "a, e, i, o, u — these are all vowels!" },
+            { "text": "Write: 'V is the set of...'" }
+          ],
+          "solution": "V = The set of vowels in the English alphabet.",
+          "solutionSteps": [
+            { "step": 1, "text": "a, e, i, o, u are the 5 vowels of the English alphabet." },
+            { "step": 2, "text": "Answer: 'V is the set of vowels in the English alphabet.'" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q8e",
+          "groupId": "ex1-q8",
+          "number": "8e",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$F = \\{1, 2, 7, 14\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Check: 14 ÷ 1 = 14 ✓, 14 ÷ 2 = 7 ✓, 14 ÷ 7 = 2 ✓, 14 ÷ 14 = 1 ✓. What do 1, 2, 7, 14 have in common with 14?",
+          "hintSteps": [
+            { "text": "Try dividing 14 by each element: 1, 2, 7, 14." },
+            { "text": "14 ÷ 1 = 14 (exact), 14 ÷ 2 = 7 (exact), 14 ÷ 7 = 2 (exact), 14 ÷ 14 = 1 (exact)." },
+            { "text": "They are all factors of 14!" }
+          ],
+          "solution": "F = The set of factors of 14.",
+          "solutionSteps": [
+            { "step": 1, "text": "14 ÷ 1 = 14 → 1 is a factor ✓" },
+            { "step": 2, "text": "14 ÷ 2 = 7 → 2 is a factor ✓" },
+            { "step": 3, "text": "14 ÷ 7 = 2 → 7 is a factor ✓" },
+            { "step": 4, "text": "14 ÷ 14 = 1 → 14 is a factor ✓" },
+            { "step": 5, "text": "Answer: 'F is the set of factors of 14.'" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q8f",
+          "groupId": "ex1-q8",
+          "number": "8f",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in descriptive method.\n\n$D = \\{4, 8, 12, 16\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "4, 8, 12, 16... notice the pattern: 4×1, 4×2, 4×3, 4×4. They are multiples of 4!",
+          "hintSteps": [
+            { "text": "4 = 4×1, 8 = 4×2, 12 = 4×3, 16 = 4×4" },
+            { "text": "They are the first four multiples of 4." }
+          ],
+          "solution": "D = The set of the first four multiples of 4.",
+          "solutionSteps": [
+            { "step": 1, "text": "4 = 4×1 (1st multiple of 4)" },
+            { "step": 2, "text": "8 = 4×2 (2nd multiple), 12 = 4×3 (3rd multiple), 16 = 4×4 (4th multiple)" },
+            { "step": 3, "text": "Answer: 'D is the set of the first four multiples of 4.'" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q9a",
+          "groupId": "ex1-q9",
+          "number": "9a",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$W = \\{0, 1, 2, 3, 4\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "These are whole numbers. What is the condition? They are all less than 5.",
+          "hintSteps": [
+            { "text": "Whole numbers start from 0: 0, 1, 2, 3, 4, 5, ..." },
+            { "text": "The elements are 0, 1, 2, 3, 4 → condition: x is whole number AND x < 5." },
+            { "text": "Format: W = {x : x is a whole number, x < 5}" }
+          ],
+          "solution": "$W = \\{x : x \\text{ is a whole number, } x < 5\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "Elements: 0, 1, 2, 3, 4 — these are whole numbers." },
+            { "step": 2, "text": "All are less than 5." },
+            { "step": 3, "text": "W = {x : x is a whole number, x < 5}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q9b",
+          "groupId": "ex1-q9",
+          "number": "9b",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$S = \\{1, 4, 9, 16, 25\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "1=1², 4=2², 9=3², 16=4², 25=5². These are perfect squares!",
+          "hintSteps": [
+            { "text": "1 = 1×1 = 1², 4 = 2×2 = 2², 9 = 3×3 = 3²" },
+            { "text": "16 = 4×4 = 4², 25 = 5×5 = 5²" },
+            { "text": "These are perfect square numbers. S = {x : x is a perfect square number, x ≤ 25}" }
+          ],
+          "solution": "$S = \\{x : x \\text{ is a perfect square number, } x \\leq 25\\}$\n\nOR equivalently: $S = \\{n^2 : n \\in \\{1, 2, 3, 4, 5\\}\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "1=1², 4=2², 9=3², 16=4², 25=5² — all perfect squares." },
+            { "step": 2, "text": "S = {x : x is a perfect square number, x ≤ 25}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q9c",
+          "groupId": "ex1-q9",
+          "number": "9c",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$O = \\{1, 3, 5, 7, 9\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "1, 3, 5, 7, 9 are all odd numbers. What is the range?",
+          "hintSteps": [
+            { "text": "All are odd numbers." },
+            { "text": "They range from 1 to 9 (all ≤ 9 or < 10)." },
+            { "text": "O = {x : x is an odd number, x ≤ 9}" }
+          ],
+          "solution": "$O = \\{x : x \\text{ is an odd number, } x \\leq 9\\}$\n\nOR: $O = \\{x : x \\text{ is an odd number, } x < 10\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "1, 3, 5, 7, 9 are all odd numbers." },
+            { "step": 2, "text": "Largest element is 9." },
+            { "step": 3, "text": "O = {x : x is an odd number, x ≤ 9}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q9d",
+          "groupId": "ex1-q9",
+          "number": "9d",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$A = \\{a, b, c, d, e\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "a, b, c, d, e — these are the first five letters of the English alphabet.",
+          "hintSteps": [
+            { "text": "a=1st, b=2nd, c=3rd, d=4th, e=5th letter of English alphabet." },
+            { "text": "A = {x : x is one of the first five letters of the English alphabet}" }
+          ],
+          "solution": "$A = \\{x : x \\text{ is one of the first five letters of the English alphabet}\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "a, b, c, d, e are the first 5 letters of the English alphabet." },
+            { "step": 2, "text": "A = {x : x is one of the first five letters of the English alphabet}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q9e",
+          "groupId": "ex1-q9",
+          "number": "9e",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$F = \\{1, 3, 5, 15\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Check: 15÷1=15 ✓, 15÷3=5 ✓, 15÷5=3 ✓, 15÷15=1 ✓. What is the relationship of these numbers to 15?",
+          "hintSteps": [
+            { "text": "15 ÷ 1 = 15, 15 ÷ 3 = 5, 15 ÷ 5 = 3, 15 ÷ 15 = 1 — all exact!" },
+            { "text": "1, 3, 5, 15 are all factors of 15." },
+            { "text": "F = {x : x is a factor of 15}" }
+          ],
+          "solution": "$F = \\{x : x \\text{ is a factor of } 15\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "15 ÷ 1 = 15 ✓, 15 ÷ 3 = 5 ✓, 15 ÷ 5 = 3 ✓, 15 ÷ 15 = 1 ✓" },
+            { "step": 2, "text": "All are factors of 15." },
+            { "step": 3, "text": "F = {x : x is a factor of 15}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q9f",
+          "groupId": "ex1-q9",
+          "number": "9f",
+          "type": "descriptive",
+          "section": "creative",
+          "question": "Let's express the following sets in set-builder method.\n\n$M = \\{3, 6, 9, 12, 15, 18\\}$",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "3=3×1, 6=3×2, 9=3×3, 12=3×4, 15=3×5, 18=3×6. These are multiples of 3!",
+          "hintSteps": [
+            { "text": "3, 6, 9, 12, 15, 18 — all divisible by 3." },
+            { "text": "They are multiples of 3, up to 18." },
+            { "text": "M = {x : x is a multiple of 3, x ≤ 18}" }
+          ],
+          "solution": "$M = \\{x : x \\text{ is a multiple of 3, } x \\leq 18\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "3×1=3, 3×2=6, 3×3=9, 3×4=12, 3×5=15, 3×6=18" },
+            { "step": 2, "text": "All are multiples of 3, with maximum value 18." },
+            { "step": 3, "text": "M = {x : x is a multiple of 3, x ≤ 18}" }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q10a-i",
+          "groupId": "ex1-q10a",
+          "number": "10a(i)",
+          "type": "descriptive",
+          "section": "creative",
+          "context": "$\\{2, 4, 6, 8\\}$ is a given collection of numbers.",
+          "question": "State with reason whether the collection $\\{2, 4, 6, 8\\}$ is a well-defined collection or not.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "Can you clearly decide if any number belongs to this collection? Is there a fixed rule?",
+          "hintSteps": [
+            { "text": "Ask: is there a clear rule for membership?" },
+            { "text": "These are even numbers less than 10 — anyone can verify if a number belongs." },
+            { "text": "Yes, this is well-defined!" }
+          ],
+          "solution": "Yes, {2, 4, 6, 8} is a well-defined collection because these are even numbers less than 10. There is a clear, objective rule: a number belongs if it is even AND less than 10. Anyone can verify whether a given number belongs or not — there is no ambiguity.",
+          "solutionSteps": [
+            { "step": 1, "text": "Check: is there an objective rule for membership?" },
+            { "step": 2, "text": "Rule: even numbers less than 10." },
+            { "step": 3, "text": "2 ÷ 2 = 1 (even ✓), 4 ÷ 2 = 2 (even ✓), 6 ÷ 2 = 3 (even ✓), 8 ÷ 2 = 4 (even ✓)." },
+            { "step": 4, "text": "Conclusion: YES, this is a well-defined collection → it IS a set." }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q10a-ii",
+          "groupId": "ex1-q10a",
+          "number": "10a(ii)",
+          "type": "text-input",
+          "section": "creative",
+          "context": "$\\{2, 4, 6, 8\\}$ is a given collection of numbers.",
+          "question": "Express the collection $\\{2, 4, 6, 8\\}$ in set notational form.",
+          "correctAnswer": "A = {2, 4, 6, 8}",
+          "answerMode": "contains",
+          "expectedElements": ["2", "4", "6", "8"],
+          "hint": "Set notation: give it a capital letter name and write elements inside { }.",
+          "hintSteps": [
+            { "text": "Choose a capital letter name, e.g. A." },
+            { "text": "Write: A = {2, 4, 6, 8}" }
+          ],
+          "solution": "Let A = {2, 4, 6, 8}\n\nThe set is named A (capital letter) and the elements are listed inside curly brackets.",
+          "solutionSteps": [
+            { "step": 1, "text": "Name the set with a capital letter: A" },
+            { "step": 2, "text": "Write elements inside { }: A = {2, 4, 6, 8}" }
+          ],
+          "points": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ex1-q10a-iii",
+          "groupId": "ex1-q10a",
+          "number": "10a(iii)",
+          "type": "descriptive",
+          "section": "creative",
+          "context": "$\\{2, 4, 6, 8\\}$ is a given collection of numbers.",
+          "question": "Rewrite the collection $\\{2, 4, 6, 8\\}$ in set-builder form.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "These are even numbers less than 10. Format: A = {x : x is ... }",
+          "hintSteps": [
+            { "text": "2, 4, 6, 8 are even numbers." },
+            { "text": "They are all less than 10." },
+            { "text": "A = {x : x is an even number, x < 10}" }
+          ],
+          "solution": "$A = \\{x : x \\text{ is an even number, } x < 10\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "2, 4, 6, 8 are even numbers less than 10." },
+            { "step": 2, "text": "A = {x : x is an even number, x < 10}" }
+          ],
+          "points": 15,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q10b-i",
+          "groupId": "ex1-q10b",
+          "number": "10b(i)",
+          "type": "text-input",
+          "section": "creative",
+          "context": "$A = \\{\\text{factor of } 18\\}$ is a given set.",
+          "question": "Rewrite the set $A = \\{\\text{factor of 18}\\}$ in listing method.",
+          "correctAnswer": "1, 2, 3, 6, 9, 18",
+          "answerMode": "set",
+          "expectedElements": ["1", "2", "3", "6", "9", "18"],
+          "hint": "Find all numbers that divide 18 exactly (no remainder).",
+          "hintSteps": [
+            { "text": "18 ÷ 1 = 18 ✓, 18 ÷ 2 = 9 ✓, 18 ÷ 3 = 6 ✓" },
+            { "text": "18 ÷ 4 = 4 rem 2 ✗, 18 ÷ 5 = 3 rem 3 ✗, 18 ÷ 6 = 3 ✓" },
+            { "text": "18 ÷ 9 = 2 ✓, 18 ÷ 18 = 1 ✓" }
+          ],
+          "solution": "$A = \\{1, 2, 3, 6, 9, 18\\}$\n\nFactors of 18: 1, 2, 3, 6, 9, 18.",
+          "solutionSteps": [
+            { "step": 1, "text": "18 ÷ 1 = 18 → 1 is a factor ✓" },
+            { "step": 2, "text": "18 ÷ 2 = 9 → 2 is a factor ✓" },
+            { "step": 3, "text": "18 ÷ 3 = 6 → 3 is a factor ✓" },
+            { "step": 4, "text": "18 ÷ 4 = 4 rem 2 → not a factor" },
+            { "step": 5, "text": "18 ÷ 6 = 3 → 6 is a factor ✓" },
+            { "step": 6, "text": "18 ÷ 9 = 2 → 9 is a factor ✓" },
+            { "step": 7, "text": "18 ÷ 18 = 1 → 18 is a factor ✓" },
+            { "step": 8, "text": "A = {1, 2, 3, 6, 9, 18}" }
+          ],
+          "points": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q10b-ii",
+          "groupId": "ex1-q10b",
+          "number": "10b(ii)",
+          "type": "true-false",
+          "section": "creative",
+          "context": "$A = \\{\\text{factor of } 18\\}$ is a given set.",
+          "question": "Is 9 a member of the set A? (A = factors of 18)",
+          "options": [
+            { "id": "true", "text": "Yes, 9 ∈ A" },
+            { "id": "false", "text": "No, 9 ∉ A" }
+          ],
+          "correctAnswer": "true",
+          "answerMode": "exact",
+          "hint": "Check if 18 ÷ 9 gives an exact answer (no remainder).",
+          "hintSteps": [
+            { "text": "18 ÷ 9 = ?" },
+            { "text": "18 ÷ 9 = 2 exactly (no remainder) → 9 is a factor of 18!" }
+          ],
+          "solution": "Yes, 9 ∈ A because 18 ÷ 9 = 2 exactly. Since 9 divides 18 with no remainder, 9 is a factor of 18 and therefore a member of A.",
+          "solutionSteps": [
+            { "step": 1, "text": "Check: 18 ÷ 9 = 2 (no remainder)" },
+            { "step": 2, "text": "Since 9 divides 18 exactly, 9 is a factor of 18." },
+            { "step": 3, "text": "A = {factors of 18}, so 9 ∈ A → YES" }
+          ],
+          "points": 10,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q10b-iii",
+          "groupId": "ex1-q10b",
+          "number": "10b(iii)",
+          "type": "descriptive",
+          "section": "creative",
+          "context": "$A = \\{\\text{factor of } 18\\}$ is a given set.",
+          "question": "Express the set $A = \\{\\text{factor of 18}\\}$ in set-builder form.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "The condition is: x must be a factor of 18. Use the format A = {x : x is ...}",
+          "hintSteps": [
+            { "text": "Format: A = {x : x is a factor of 18}" }
+          ],
+          "solution": "$A = \\{x : x \\text{ is a factor of } 18\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "The rule: x divides 18 exactly." },
+            { "step": 2, "text": "A = {x : x is a factor of 18}" }
+          ],
+          "points": 15,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q10c-i",
+          "groupId": "ex1-q10c",
+          "number": "10c(i)",
+          "type": "text-input",
+          "section": "creative",
+          "context": "Ramesh and Rejina are students of class 6. Ramesh asked Rejina to write $F = \\{\\text{letters of the word 'rhododendron'}\\}$ in listing method. Rejina writes $F = \\{r, h, o, d, o, d, e, n, d, r, o, n\\}$.",
+          "question": "Is Rejina's answer correct? If not, write the correct answer.",
+          "correctAnswer": "r, h, o, d, e, n",
+          "answerMode": "set",
+          "expectedElements": ["r", "h", "o", "d", "e", "n"],
+          "hint": "In a set, each element appears only ONCE. Rejina listed repeated letters multiple times — that is wrong. Find the unique letters.",
+          "hintSteps": [
+            { "text": "Spell 'rhododendron': r-h-o-d-o-d-e-n-d-r-o-n" },
+            { "text": "Count: r (×2), h (×1), o (×3), d (×3), e (×1), n (×2)" },
+            { "text": "Unique letters only: r, h, o, d, e, n" }
+          ],
+          "solution": "Rejina's answer is INCORRECT.\n\nCorrect answer: $F = \\{r, h, o, d, e, n\\}$\n\nIn a set, no element is repeated. 'rhododendron' has: r(×2), h(×1), o(×3), d(×3), e(×1), n(×2). The unique letters are: r, h, o, d, e, n.",
+          "solutionSteps": [
+            { "step": 1, "text": "Spell 'rhododendron': r-h-o-d-o-d-e-n-d-r-o-n (12 letters)" },
+            { "step": 2, "text": "r appears 2 times → write once: r" },
+            { "step": 3, "text": "h appears 1 time → h" },
+            { "step": 4, "text": "o appears 3 times → write once: o" },
+            { "step": 5, "text": "d appears 3 times → write once: d" },
+            { "step": 6, "text": "e appears 1 time → e" },
+            { "step": 7, "text": "n appears 2 times → write once: n" },
+            { "step": 8, "text": "F = {r, h, o, d, e, n} — only 6 unique letters." }
+          ],
+          "points": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "ex1-q10c-ii",
+          "groupId": "ex1-q10c",
+          "number": "10c(ii)",
+          "type": "symbol-fill",
+          "section": "creative",
+          "context": "$F = \\{r, h, o, d, e, n\\}$ (letters of 'rhododendron')",
+          "question": "Insert the appropriate symbol $\\in$ or $\\notin$:\n\n$b$ _____ $F$",
+          "options": [
+            { "id": "in", "text": "∈ (belongs to)" },
+            { "id": "notin", "text": "∉ (does not belong to)" }
+          ],
+          "correctAnswer": "notin",
+          "answerMode": "exact",
+          "hint": "F = {r, h, o, d, e, n}. Is the letter 'b' anywhere in 'rhododendron'?",
+          "hintSteps": [
+            { "text": "Spell 'rhododendron': r-h-o-d-o-d-e-n-d-r-o-n" },
+            { "text": "There is no 'b' in this word." },
+            { "text": "Therefore b ∉ F" }
+          ],
+          "solution": "$b \\notin F$ because 'b' does not appear anywhere in the word 'rhododendron'. $F = \\{r, h, o, d, e, n\\}$ and b is not among these letters.",
+          "solutionSteps": [
+            { "step": 1, "text": "F = {r, h, o, d, e, n}" },
+            { "step": 2, "text": "Check if 'b' is in F: r ✗, h ✗, o ✗, d ✗, e ✗, n ✗ — 'b' not found!" },
+            { "step": 3, "text": "b ∉ F" }
+          ],
+          "points": 10,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ex1-q10c-iii",
+          "groupId": "ex1-q10c",
+          "number": "10c(iii)",
+          "type": "descriptive",
+          "section": "creative",
+          "context": "$F = \\{r, h, o, d, e, n\\}$ (letters of 'rhododendron')",
+          "question": "Rewrite the set $F = \\{r, h, o, d, e, n\\}$ in set-builder form.",
+          "correctAnswer": "",
+          "answerMode": "none",
+          "hint": "The elements are the unique letters of the word 'rhododendron'. Use format: F = {x : x is ...}",
+          "hintSteps": [
+            { "text": "The elements r, h, o, d, e, n are all letters of 'rhododendron'." },
+            { "text": "F = {x : x is a letter of the word 'rhododendron'}" }
+          ],
+          "solution": "$F = \\{x : x \\text{ is a letter of the word 'rhododendron'}\\}$",
+          "solutionSteps": [
+            { "step": 1, "text": "The rule: x must be a letter appearing in 'rhododendron'." },
+            { "step": 2, "text": "F = {x : x is a letter of the word 'rhododendron'}" }
+          ],
+          "points": 15,
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}
